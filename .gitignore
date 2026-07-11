@@ -1,0 +1,15 @@
+# Never commit secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+*api-token*
+*.secret
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
